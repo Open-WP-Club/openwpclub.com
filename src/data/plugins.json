@@ -377,11 +377,11 @@
         "name": "google-scholar-wp.zip",
         "url": "https://github.com/Open-WP-Club/google-scholar-wp/releases/download/1.7.0/google-scholar-wp.zip",
         "size": 84127,
-        "downloadCount": 13,
+        "downloadCount": 14,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 13
+    "releaseDownloads": 14
   },
   {
     "id": "gravity-forms-shopify-integration",
@@ -1432,7 +1432,7 @@
         "name": "StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "size": 206384923,
-        "downloadCount": 20,
+        "downloadCount": 23,
         "contentType": "application/x-msdos-program"
       },
       {
@@ -1443,7 +1443,7 @@
         "contentType": "application/x-debian-package"
       }
     ],
-    "releaseDownloads": 162,
+    "releaseDownloads": 165,
     "platforms": [
       "windows",
       "macos",
