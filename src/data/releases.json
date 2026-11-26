@@ -1,5 +1,14 @@
 [
   {
+    "repo": "purgekit",
+    "name": "0.4.0",
+    "version": "0.4.0",
+    "publishedAt": "2026-11-26T08:12:32Z",
+    "url": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.4.0",
+    "notes": "## PurgeKit 0.4.0\n\n- release 0.4.0: improve cache invalidation and diagnostics\n\n### Installation\nDownload `purgekit-0.4.0.zip` and upload it via **Plugins → Add New → Upload Plugin**.\n",
+    "category": "plugin"
+  },
+  {
     "repo": "multi-store-sync-for-woocommerce",
     "name": "5.5.0",
     "version": "5.5.0",

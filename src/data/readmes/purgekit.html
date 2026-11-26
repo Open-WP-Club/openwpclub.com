@@ -1,0 +1,163 @@
+<h1>PurgeKit</h1>
+<p>One control centre for every cache layer on a WordPress site. PurgeKit notices when your site changes, purges your cache plugin, host cache, Varnish and CDN <strong>in the right order (inside to outside)</strong>, then warms the cache again.</p>
+<p>Free and open source (GPL-2.0-or-later). No paid tier, no telemetry.</p>
+<blockquote>
+<p><strong>Validation:</strong> PHP unit tests, WordPress integration tests in wp-env, and automated React component tests. Configured third-party cache services still need verification against their real infrastructure.</p>
+</blockquote>
+<h2>Requirements</h2>
+<ul>
+<li>PHP 8.2 to 8.6</li>
+<li>WordPress 6.6 or newer</li>
+</ul>
+<h2>What it does</h2>
+<ul>
+<li><strong>Detects changes</strong>: posts, terms, menus, widgets, Customizer, key settings, theme/plugin switches and updates, approved comments, WooCommerce stock, ACF options, and theme/plugin files changed outside WordPress (FTP, git deploys).</li>
+<li><strong>Three modes</strong>: notify me, flush automatically, or scheduled flush (hourly to weekly, optionally skipped when nothing changed).</li>
+<li><strong>Smart purging</strong>: a changed post purges that post, the home page, its terms, author and date archives and the feed. Site-wide changes purge everything.</li>
+<li><strong>Ordered purging</strong>: object cache, then cache plugin, then host, then Varnish, then CDN. A failing layer is recorded and the run is marked <code>partial</code>; it never fails silently.</li>
+<li><strong>Cache warming</strong> in the background after a purge.</li>
+<li><strong>History</strong> of every flush with the result of each layer, and who or what started it (user, request, rules, kind of change).</li>
+<li><strong>First-run setup</strong> and a <strong>Health</strong> tab that checks the saved credentials (Cloudflare token, webhook key, Slack) and the setup.</li>
+<li><strong>Flush storm detection</strong>: warns, and can pause automatic flushing, when many full flushes happen in a short time.</li>
+<li><strong>Rule chains</strong>: a rule can wait before it runs (for a CDN that refetches a stale copy right after a purge) or run only when an earlier step failed.</li>
+<li><strong>Cache tags and soft purge</strong>: pages carry <code>Surrogate-Key</code> / <code>Cache-Tag</code> headers, a changed post is purged by tag on Fastly and Cloudflare, and Fastly can mark content stale instead of deleting it.</li>
+<li><strong>Impact</strong> tab, <strong>Run again</strong> / <strong>Retry failed layers</strong> from History, alerts to <strong>Slack, Discord, Teams, email and a JSON webhook</strong>, and <strong>Reload CSS and JavaScript in browsers</strong>.</li>
+<li><strong>REST API</strong>, <strong>WP-CLI</strong>, a <strong>deploy webhook</strong> and a small <strong>React dashboard</strong> (Settings → PurgeKit).</li>
+<li><strong>Admin bar</strong> "Purge this page" and a "Purge cache" row action in post lists.</li>
+</ul>
+<h3>Supported layers</h3>
+<p>Object cache, PHP OPcache and APCu (opt-in), database transients (opt-in), WP Rocket, LiteSpeed Cache, W3 Total Cache, WP Super Cache, WP Fastest Cache, Cache Enabler, WP-Optimize, FlyingPress, Swift Performance, Breeze, Nginx Helper, Nginx FastCGI cache, Varnish, SiteGround, WP Engine, Kinsta, SpinupWP, Pantheon, Cloudflare, Fastly, Bunny CDN, KeyCDN, Sucuri and a custom webhook. Elementor, Divi, Beaver Builder, Autoptimize, Perfmatters and Oxygen (universal CSS) files can be cleared too (opt-in).</p>
+<h2>Install</h2>
+<ol>
+<li>Download or build <code>purgekit.zip</code> (see <a href="#development">Development</a>) and upload it in Plugins → Add New.</li>
+<li>Activate it and open Settings → PurgeKit.</li>
+<li>For Cloudflare, add the zone ID and an API token (Zone · Cache Purge · Purge). Prefer constants in <code>wp-config.php</code>:</li>
+</ol>
+<pre><code class="language-php">define( 'PURGEKIT_CLOUDFLARE_TOKEN', '...' );
+</code></pre>
+<p>Keys entered in the UI are stored encrypted (libsodium) and are never shown again.</p>
+<h3>Why isn't it cached?</h3>
+<p>The <strong>Inspector</strong> tab has a second button next to <em>Inspect</em>: <strong>Why isn't it cached?</strong> It fetches the page twice as an anonymous visitor and reports whether a cache answered the second time. If none did, it lists what stops caching, worst first: cookies set on an anonymous visit (by name only, never the value), <code>Cache-Control: private</code>, <code>no-store</code> or <code>no-cache</code>, <code>Vary: Cookie</code>, error status codes, query strings, and what Cloudflare says (<code>DYNAMIC</code>, <code>BYPASS</code>).</p>
+<h3>Cloudflare extras</h3>
+<p>With Cloudflare set up, Settings → PurgeKit → Settings has a <strong>Cloudflare tools</strong> panel: purge by URL prefix (<code>example.com/blog/</code>) or by cache tag (all plans), switch <strong>development mode</strong> on or off (it ends by itself after three hours), and see whether <strong>Automatic Platform Optimization</strong> is on. Development mode and the APO status need a token that can also read zone settings; the purge works with a purge-only token.</p>
+<h3>Many sites</h3>
+<ul>
+<li><strong>Export and import.</strong> Settings → PurgeKit → Settings can download the settings and the saved rules as a JSON file and import it on another site. API tokens, webhook keys and the Slack address are never exported, and neither is the "allow purges from staging" switch.</li>
+<li><strong><code>wp-config.php</code>.</strong> Fix settings for every site with one array. A fixed setting is shown in the admin but cannot be changed there:</li>
+</ul>
+<pre><code class="language-php">define( 'PURGEKIT_CONFIG', array(
+	'mode'               =&gt; 'auto',
+	'exclude_paths'      =&gt; array( '/cart/*', '/checkout/*' ),
+	'warm_sitemap_limit' =&gt; 10,
+) );
+</code></pre>
+<p>The names are the ones in the exported file. Secrets keep their own constants (<code>PURGEKIT_CLOUDFLARE_TOKEN</code>, and so on).</p>
+<h3>Editor</h3>
+<p>The block editor's document sidebar has a <strong>PurgeKit cache</strong> panel. Press <em>Check caches</em> to see which layers serve the page to visitors, and purge one layer or the whole page from there. Nothing is requested until you press the button.</p>
+<h2>Usage</h2>
+<h3>WP-CLI</h3>
+<pre><code class="language-bash">wp purgekit flush                 # everything
+wp purgekit flush https://example.com/page/
+wp purgekit flush --post=123
+wp purgekit flush --dry-run       # show what would be purged, purge nothing
+wp purgekit status
+wp purgekit layers
+wp purgekit scan                  # look for file changes made outside WordPress
+wp purgekit warm
+</code></pre>
+<p><code>flush</code> exits non-zero when a layer failed.</p>
+<h3>Deploy webhook</h3>
+<p>Create a key in Settings → PurgeKit, then:</p>
+<pre><code class="language-bash">curl -X POST https://example.com/wp-json/purgekit/v1/webhook/flush \
+  -H "X-PurgeKit-Key: &lt;key&gt;" \
+  -H "Content-Type: application/json" \
+  -d '{"urls":["https://example.com/page/"]}'   # body optional; omit to purge everything
+</code></pre>
+<h3>Developer hooks</h3>
+<table>
+<thead>
+<tr>
+<th>Hook</th>
+<th>Type</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>purgekit_layers</code></td>
+<td>filter</td>
+<td>Add or remove cache layers (implement <code>PurgeKit\Layers\LayerInterface</code>)</td>
+</tr>
+<tr>
+<td><code>purgekit_post_urls</code></td>
+<td>filter</td>
+<td>URLs purged when a post changes</td>
+</tr>
+<tr>
+<td><code>purgekit_preload_urls</code></td>
+<td>filter</td>
+<td>URLs warmed after a full flush</td>
+</tr>
+<tr>
+<td><code>purgekit_watched_options</code></td>
+<td>filter</td>
+<td>Options that count as a site-wide change</td>
+</tr>
+<tr>
+<td><code>purgekit_ignored_post_types</code></td>
+<td>filter</td>
+<td>Post types to ignore</td>
+</tr>
+<tr>
+<td><code>purgekit_fingerprint_dirs</code> / <code>purgekit_fingerprint_extensions</code></td>
+<td>filter</td>
+<td>What the file scan looks at</td>
+</tr>
+<tr>
+<td><code>purgekit_capability</code></td>
+<td>filter</td>
+<td>Who can manage PurgeKit (default <code>manage_options</code>)</td>
+</tr>
+<tr>
+<td><code>purgekit_history_days</code></td>
+<td>filter</td>
+<td>History retention (default 90)</td>
+</tr>
+</tbody></table>
+<h2>Architecture</h2>
+<p>REST-first. <code>src/Core</code> is plain PHP with no WordPress calls (Change → Queue → Planner → Executor → Flusher) behind small interfaces (<code>Store</code>, <code>Http</code>, <code>Lock</code>, <code>Clock</code>), so it is unit-tested with fakes. WordPress-specific code lives in adapters (<code>src/Wp</code>, <code>src/Detect</code>, <code>src/Rest</code>, <code>src/Cli</code>, <code>src/Admin</code>). The React app in <code>assets/src</code> only talks to <code>/wp-json/purgekit/v1</code>.</p>
+<h2>Change batching, dependencies and warming</h2>
+<p>Automatic mode collects changes for <strong>20 quiet seconds</strong>, with a <strong>300-second maximum</strong> from the first queued change. Both values are configurable in Settings → General (<code>batch_delay</code>: 0–120; <code>batch_maximum</code>: 30–3600, never less than the quiet window). Set the quiet time to 0 for immediate flushing. WordPress cron runs background work when it gets an opportunity; the maximum bounds the collection window, not cron delivery time. Manual purges stay immediate.</p>
+<p>Imports using WordPress <code>import_start</code> / <code>import_end</code> are grouped until they finish or reach the maximum wait. Custom importers can use <code>do_action( 'purgekit_batch_begin' )</code> and <code>do_action( 'purgekit_batch_end' )</code>. An unfinished import hold expires at the maximum wait.</p>
+<p>Before editing or deleting published content, PurgeKit captures its old URLs and tags. Old and new category, author, date and permalink dependencies are invalidated together. Direct taxonomy assignments and removals are detected too.</p>
+<p>Shared content dependencies include nested synced blocks, template parts, Query Loops by post type, Elementor <code>template_id</code> data and <code>[elementor-template id="…"]</code> shortcodes, and Beaver Builder <code>node_template_id</code> data. Global theme templates, Divi library layouts and Elementor templates with display conditions use a full purge. The dependency scan is bounded to 500 candidate records; overflow also uses a full purge. This is conservative dependency detection, not a complete parser for every builder's display rules.</p>
+<p>Preview and History explain which change selected each URL, including old dependencies and matching rules. History also keeps the selected layers and rule delays. Reasons are limited to 50 targets and ten causes per target in the interface and stored history; old history remains readable.</p>
+<p>Warming retries network failures, HTTP 408/429 and server errors up to <strong>three times</strong>, after 15, 30 and 60 seconds. HTTP 429/503 pauses the queue and honours <code>Retry-After</code> (up to one hour). Permanent errors are counted as failed. Settings → General accepts up to 50 priority warming URLs: they go first when affected, and full purges include them. Requests stay on this site's origin and do not follow redirects. Dashboard shows pending, successful and failed requests plus retry counts for the current cycle. <code>wp purgekit warm</code> processes ready work and schedules delayed retries in the background.</p>
+<h2>Comparing cache variants</h2>
+<p>Inspector → <strong>Compare cache variants</strong> compares up to four anonymous URL/device/language combinations. Choose desktop or mobile, optionally set an <code>Accept-Language</code> code, and enter translated paths or URLs with query parameters. Each variant gets its own cached-versus-cache-busted content check and cacheability report. Cookies are never supplied, and response cookie values are never included in reports. A cache-busted response is a comparison sample, not proof that every upstream cache was bypassed; dynamic content can also differ.</p>
+<p>The authenticated <code>POST /wp-json/purgekit/v1/inspect/variants</code> route accepts:</p>
+<pre><code class="language-json">{"variants":[{"url":"https://example.com/bg/?currency=BGN","device":"mobile","language":"bg-BG"},{"url":"https://example.com/en/?currency=EUR","device":"desktop","language":"en"}]}
+</code></pre>
+<h2>Development</h2>
+<pre><code class="language-bash">composer install
+pnpm install
+
+composer test        # PHPUnit unit tests
+composer lint        # PHPCS (WordPress standard)
+composer analyse     # PHPStan
+pnpm test:js        # Jest
+pnpm build          # React build into build/
+
+pnpm exec wp-env start # needs Docker
+pnpm test:php-env   # integration tests inside wp-env
+./bin/build-zip.sh   # builds purgekit.zip (production dependencies only)
+</code></pre>
+<h3>Releasing</h3>
+<p>Push a plain semver tag. The <code>Build &amp; Release</code> workflow runs the checks, stamps the tag into the plugin header, <code>PURGEKIT_VERSION</code> and <code>Stable tag</code>, builds <code>purgekit-&lt;tag&gt;.zip</code> and publishes a GitHub release with the commit list since the previous tag.</p>
+<pre><code class="language-bash">git tag 0.2.0 &amp;&amp; git push origin 0.2.0
+</code></pre>
+<blockquote>
+<p><strong>Warning:</strong> <code>wp-env</code> bind-mounts this repository into the container as <code>plugins/PurgeKit</code>. Never run <code>rm -rf</code> on that path (or a differently-cased name of it) inside the container, it deletes the working tree on the host.</p>
+</blockquote>
+<p>CI runs on PHP 8.2 to 8.6 plus the JS build and tests.</p>
+<h2>License</h2>
+<p>GPL-2.0-or-later.</p>

@@ -11,7 +11,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:24Z",
+    "lastPush": "2026-11-06T19:49:12Z",
     "createdAt": "2024-11-27T18:11:00Z",
     "topics": [
       "admin",
@@ -26,7 +26,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -79,7 +79,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:24Z",
+    "lastPush": "2026-11-06T19:49:12Z",
     "createdAt": "2026-06-02T08:40:24Z",
     "topics": [],
     "license": null,
@@ -88,7 +88,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -110,7 +110,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:24Z",
+    "lastPush": "2026-11-06T19:49:12Z",
     "createdAt": "2024-07-19T09:40:15Z",
     "topics": [
       "admin",
@@ -131,10 +131,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "3.1",
-      "woocommerceTested": "9.1.2"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-04-29T12:04:23Z",
     "releaseUrl": "https://github.com/Open-WP-Club/better-user-search/releases/tag/1.0.0",
@@ -153,7 +153,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:24Z",
+    "lastPush": "2026-11-06T19:49:12Z",
     "createdAt": "2026-09-03T13:17:08Z",
     "topics": [],
     "license": null,
@@ -162,7 +162,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -192,7 +192,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:26Z",
+    "lastPush": "2026-11-06T19:49:12Z",
     "createdAt": "2024-07-05T10:59:01Z",
     "topics": [
       "bulk-editing",
@@ -210,10 +210,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "6.0",
-      "woocommerceTested": "9.2.1"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-05-19T20:12:08Z",
     "releaseUrl": "https://github.com/Open-WP-Club/Bulk-Order-Editor/releases/tag/1.0.0",
@@ -232,7 +232,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:26Z",
+    "lastPush": "2026-11-06T19:49:12Z",
     "createdAt": "2025-12-05T15:45:30Z",
     "topics": [],
     "license": null,
@@ -241,7 +241,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -263,7 +263,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:26Z",
+    "lastPush": "2026-11-06T19:49:14Z",
     "createdAt": "2024-10-07T12:22:32Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -272,10 +272,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "8.0",
-      "woocommerceTested": "9.4"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-01-01T12:59:01Z",
     "releaseUrl": "https://github.com/Open-WP-Club/eu-vat-wp/releases/tag/1.0.0",
@@ -351,7 +351,7 @@
     "stars": 5,
     "forks": 1,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:26Z",
+    "lastPush": "2026-11-06T19:49:14Z",
     "createdAt": "2024-12-10T10:53:54Z",
     "topics": [
       "google-scholar",
@@ -365,7 +365,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.0",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.0",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -395,7 +395,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:28Z",
+    "lastPush": "2026-11-06T19:49:14Z",
     "createdAt": "2025-05-23T08:59:46Z",
     "topics": [
       "forms",
@@ -412,7 +412,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.0",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -434,7 +434,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:29Z",
+    "lastPush": "2026-11-06T19:49:14Z",
     "createdAt": "2025-11-23T07:21:02Z",
     "topics": [
       "stock-management",
@@ -446,10 +446,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.8",
-      "wordpressTested": "7.1",
+      "wordpressTested": "7.1.4",
       "php": "8.1",
       "woocommerce": "5.0",
-      "woocommerceTested": "9.9"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-09-03T12:37:38Z",
     "releaseUrl": "https://github.com/Open-WP-Club/inventory-alerts-woo/releases/tag/1.2.0",
@@ -476,7 +476,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:29Z",
+    "lastPush": "2026-11-06T19:49:14Z",
     "createdAt": "2025-08-19T05:54:09Z",
     "topics": [
       "bulk-operation",
@@ -492,10 +492,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.0",
-      "wordpressTested": "7.1",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "5.0",
-      "woocommerceTested": "11.0"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-09-03T09:55:05Z",
     "releaseUrl": "https://github.com/Open-WP-Club/inventory-insights-woocommerce/releases/tag/1.4.0",
@@ -522,7 +522,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:29Z",
+    "lastPush": "2026-11-06T19:49:14Z",
     "createdAt": "2024-07-08T09:51:13Z",
     "topics": [
       "customers",
@@ -536,10 +536,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "6.0",
-      "woocommerceTested": "9.2.1"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-05-19T20:12:27Z",
     "releaseUrl": "https://github.com/Open-WP-Club/Last-User-Orders-by-Roles/releases/tag/1.0.0",
@@ -558,7 +558,7 @@
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:31Z",
+    "lastPush": "2026-11-06T19:49:16Z",
     "createdAt": "2026-01-27T13:29:08Z",
     "topics": [
       "html-to-markdown",
@@ -573,7 +573,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -603,7 +603,7 @@
     "stars": 1,
     "forks": 1,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:31Z",
+    "lastPush": "2026-11-06T19:49:16Z",
     "createdAt": "2026-08-25T20:43:23Z",
     "topics": [
       "free",
@@ -618,10 +618,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.5",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "9.0",
-      "woocommerceTested": "11.0"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-10-05T13:06:28Z",
     "releaseUrl": "https://github.com/Open-WP-Club/local-pickup-woocommerce/releases/tag/1.2.0",
@@ -648,7 +648,7 @@
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:31Z",
+    "lastPush": "2026-11-06T19:49:16Z",
     "createdAt": "2025-01-13T13:52:57Z",
     "topics": [
       "logo-design",
@@ -662,7 +662,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.9",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -691,8 +691,8 @@
     "wordpressUrl": "",
     "stars": 0,
     "forks": 1,
-    "openIssues": 5,
-    "lastPush": "2026-11-05T07:24:28Z",
+    "openIssues": 4,
+    "lastPush": "2026-11-26T07:25:42Z",
     "createdAt": "2026-08-06T13:37:42Z",
     "topics": [
       "automation",
@@ -709,10 +709,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.8",
-      "wordpressTested": "7.1",
+      "wordpressTested": "7.1.4",
       "php": "8.3",
       "woocommerce": "6.0",
-      "woocommerceTested": "11.1"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-11-11T07:11:20Z",
     "releaseUrl": "https://github.com/Open-WP-Club/multi-store-sync-for-woocommerce/releases/tag/5.5.0",
@@ -739,7 +739,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:33Z",
+    "lastPush": "2026-11-06T19:49:16Z",
     "createdAt": "2025-06-13T14:24:24Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -748,7 +748,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.9",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -770,7 +770,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-11-01T11:19:54Z",
+    "lastPush": "2026-11-22T12:39:27Z",
     "createdAt": "2025-05-19T19:01:14Z",
     "topics": [],
     "license": "MIT",
@@ -794,7 +794,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:33Z",
+    "lastPush": "2026-11-06T19:49:17Z",
     "createdAt": "2025-06-08T18:33:12Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -803,10 +803,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.0",
-      "wordpressTested": "6.4",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "5.0",
-      "woocommerceTested": "9.0"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-08-25T17:02:20Z",
     "releaseUrl": "https://github.com/Open-WP-Club/order-payment-limiter-woo/releases/tag/1.0.0",
@@ -825,7 +825,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:33Z",
+    "lastPush": "2026-11-06T19:49:18Z",
     "createdAt": "2026-02-11T10:37:06Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -834,10 +834,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "7.0",
-      "woocommerceTested": "9.6"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-07-14T13:40:15Z",
     "releaseUrl": "https://github.com/Open-WP-Club/order-printing-woocommerce/releases/tag/1.3.0",
@@ -864,7 +864,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:33Z",
+    "lastPush": "2026-11-06T19:49:18Z",
     "createdAt": "2026-08-06T09:38:02Z",
     "topics": [
       "payment-processing",
@@ -878,10 +878,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.5",
-      "wordpressTested": "7.0",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "8.3",
-      "woocommerceTested": "10.9"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-09-29T17:55:47Z",
     "releaseUrl": "https://github.com/Open-WP-Club/payment-method-highlighter-for-wooCommerce/releases/tag/1.4.0",
@@ -908,7 +908,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:36Z",
+    "lastPush": "2026-11-07T15:52:02Z",
     "createdAt": "2024-10-10T20:32:46Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -917,10 +917,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.9",
-      "wordpressTested": "6.9",
+      "wordpressTested": "7.1.4",
       "php": "8.0",
       "woocommerce": "9.0",
-      "woocommerceTested": "9.5"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-11-07T15:52:03Z",
     "releaseUrl": "https://github.com/Open-WP-Club/phone-order-woo/releases/tag/2.0.1",
@@ -947,7 +947,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-28T09:22:55Z",
+    "lastPush": "2026-11-06T19:49:18Z",
     "createdAt": "2024-09-09T15:14:57Z",
     "topics": [],
     "license": null,
@@ -956,7 +956,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "7.1",
+      "wordpressTested": "7.1.4",
       "php": "8.0",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -986,7 +986,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:36Z",
+    "lastPush": "2026-11-06T19:49:18Z",
     "createdAt": "2026-01-14T09:05:56Z",
     "topics": [
       "showcase",
@@ -1000,7 +1000,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1022,7 +1022,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-11-02T06:13:04Z",
+    "lastPush": "2026-11-06T19:49:19Z",
     "createdAt": "2025-08-05T17:00:16Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1031,10 +1031,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.9",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.1",
       "woocommerce": "9.0",
-      "woocommerceTested": "11.1"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-11-02T06:17:23Z",
     "releaseUrl": "https://github.com/Open-WP-Club/Priority-Processing-WooCommerce/releases/tag/1.9.2",
@@ -1061,7 +1061,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:36Z",
+    "lastPush": "2026-11-06T19:49:21Z",
     "createdAt": "2026-05-01T10:56:55Z",
     "topics": [
       "product",
@@ -1076,10 +1076,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.8",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
-      "woocommerceTested": ""
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-05-01T12:01:27Z",
     "releaseUrl": "https://github.com/Open-WP-Club/product-health-check-woocommerce/releases/tag/1.1.1",
@@ -1095,6 +1095,52 @@
     "releaseDownloads": 9
   },
   {
+    "id": "purgekit",
+    "name": "PurgeKit",
+    "description": "One control centre for every cache layer on a WordPress site. PurgeKit notices when your site changes, purges your cache plugin, host cache, Varnish and CDN in the right order (inside to outside), then warms the cache again.",
+    "version": "0.4.0",
+    "downloads": "",
+    "rating": "",
+    "githubUrl": "https://github.com/Open-WP-Club/PurgeKit",
+    "wordpressUrl": "",
+    "stars": 0,
+    "forks": 0,
+    "openIssues": 0,
+    "lastPush": "2026-11-26T08:11:13Z",
+    "createdAt": "2026-11-24T14:05:26Z",
+    "topics": [
+      "cache-cleaner",
+      "cache-control",
+      "cache-invalidation",
+      "cachemanager",
+      "wordpress",
+      "wordpress-plugin"
+    ],
+    "license": null,
+    "language": "PHP",
+    "defaultBranch": "main",
+    "category": "plugin",
+    "compatibility": {
+      "wordpress": "6.6",
+      "wordpressTested": "7.1",
+      "php": "8.2",
+      "woocommerce": "",
+      "woocommerceTested": ""
+    },
+    "releasePublishedAt": "2026-11-26T08:12:32Z",
+    "releaseUrl": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.4.0",
+    "releaseAssets": [
+      {
+        "name": "purgekit-0.4.0.zip",
+        "url": "https://github.com/Open-WP-Club/PurgeKit/releases/download/0.4.0/purgekit-0.4.0.zip",
+        "size": 223796,
+        "downloadCount": 2,
+        "contentType": "application/zip"
+      }
+    ],
+    "releaseDownloads": 2
+  },
+  {
     "id": "rank-math-automation-wp",
     "name": "Rank Math Automation WP",
     "description": "Optimize WooCommerce products for SEO using RankMath",
@@ -1106,7 +1152,7 @@
     "stars": 1,
     "forks": 0,
     "openIssues": 2,
-    "lastPush": "2026-10-13T07:07:38Z",
+    "lastPush": "2026-11-06T19:49:21Z",
     "createdAt": "2024-07-24T12:28:10Z",
     "topics": [
       "rank-math",
@@ -1121,7 +1167,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "6.9",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1143,7 +1189,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:38Z",
+    "lastPush": "2026-11-06T19:49:21Z",
     "createdAt": "2024-08-28T12:54:16Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1152,7 +1198,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.6.2",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1174,7 +1220,7 @@
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:38Z",
+    "lastPush": "2026-11-06T19:49:21Z",
     "createdAt": "2025-01-28T10:41:13Z",
     "topics": [
       "bulk-operation",
@@ -1190,10 +1236,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.7",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "9.0",
-      "woocommerceTested": "9.6"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-02-09T13:29:32Z",
     "releaseUrl": "https://github.com/Open-WP-Club/sku-auto-woocommerce/releases/tag/2.2.2",
@@ -1220,7 +1266,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:38Z",
+    "lastPush": "2026-11-06T19:49:21Z",
     "createdAt": "2025-11-04T10:21:53Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1229,10 +1275,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.8",
-      "wordpressTested": "6.4",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "5.0",
-      "woocommerceTested": "8.5"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-11-04T15:10:08Z",
     "releaseUrl": "https://github.com/Open-WP-Club/smart-product-export-woo/releases/tag/1.1.0",
@@ -1259,7 +1305,7 @@
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:40Z",
+    "lastPush": "2026-11-06T19:49:21Z",
     "createdAt": "2025-08-25T11:30:12Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1268,7 +1314,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.0",
-      "wordpressTested": "7.1",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1298,7 +1344,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:40Z",
+    "lastPush": "2026-11-06T19:49:23Z",
     "createdAt": "2024-07-17T08:29:30Z",
     "topics": [
       "automatic-control",
@@ -1312,7 +1358,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.1",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1334,7 +1380,7 @@
     "stars": 2,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:40Z",
+    "lastPush": "2026-11-07T21:04:09Z",
     "createdAt": "2026-02-21T19:09:21Z",
     "topics": [
       "exporting-data",
@@ -1347,7 +1393,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.3",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1368,8 +1414,8 @@
     "wordpressUrl": "",
     "stars": 1,
     "forks": 0,
-    "openIssues": 3,
-    "lastPush": "2026-11-06T15:49:12Z",
+    "openIssues": 5,
+    "lastPush": "2026-11-25T19:51:43Z",
     "createdAt": "2026-08-03T12:59:31Z",
     "topics": [],
     "license": "MIT",
@@ -1425,14 +1471,14 @@
         "name": "StoreOS.-.Built.for.WooCommerce.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.1.0.3.exe",
         "size": 108474932,
-        "downloadCount": 20,
+        "downloadCount": 21,
         "contentType": "application/x-msdos-program"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "size": 206384923,
-        "downloadCount": 23,
+        "downloadCount": 24,
         "contentType": "application/x-msdos-program"
       },
       {
@@ -1443,7 +1489,7 @@
         "contentType": "application/x-debian-package"
       }
     ],
-    "releaseDownloads": 165,
+    "releaseDownloads": 167,
     "platforms": [
       "windows",
       "macos",
@@ -1476,7 +1522,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:40Z",
+    "lastPush": "2026-11-06T19:49:23Z",
     "createdAt": "2026-06-04T17:47:58Z",
     "topics": [],
     "license": null,
@@ -1485,10 +1531,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.3",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.0",
       "woocommerce": "",
-      "woocommerceTested": ""
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-06-04T20:22:32Z",
     "releaseUrl": "https://github.com/Open-WP-Club/taxonomy-showcase-WooCommerce/releases/tag/1.2.3",
@@ -1515,7 +1561,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:43Z",
+    "lastPush": "2026-11-06T19:49:23Z",
     "createdAt": "2024-10-23T19:18:19Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1524,7 +1570,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.9",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "8.3",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1546,7 +1592,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:43Z",
+    "lastPush": "2026-11-06T19:49:23Z",
     "createdAt": "2025-05-20T14:38:14Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1555,10 +1601,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "6.8",
+      "wordpressTested": "7.1.4",
       "php": "8.2",
       "woocommerce": "7.0",
-      "woocommerceTested": "9.9"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2026-07-15T06:41:13Z",
     "releaseUrl": "https://github.com/Open-WP-Club/User-Self-Delete/releases/tag/2.1.0",
@@ -1585,7 +1631,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:43Z",
+    "lastPush": "2026-11-06T19:49:23Z",
     "createdAt": "2024-07-17T12:28:23Z",
     "topics": [
       "pre-order",
@@ -1598,10 +1644,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.4",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "7.1",
-      "woocommerceTested": "9.2.1"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-05-19T20:11:23Z",
     "releaseUrl": "https://github.com/Open-WP-Club/WC-Pre-order/releases/tag/1.0.0",
@@ -1620,7 +1666,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:43Z",
+    "lastPush": "2026-11-06T19:49:25Z",
     "createdAt": "2024-10-02T12:58:33Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1629,10 +1675,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.6.2",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
-      "woocommerceTested": ""
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2024-10-07T08:41:01Z",
     "releaseUrl": "https://github.com/Open-WP-Club/WooCommerce-Phone-Number-Validator/releases/tag/1.1.1",
@@ -1651,7 +1697,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:45Z",
+    "lastPush": "2026-11-06T19:49:25Z",
     "createdAt": "2024-11-26T09:44:06Z",
     "topics": [
       "file-sharing",
@@ -1666,7 +1712,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1688,7 +1734,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:45Z",
+    "lastPush": "2026-11-06T19:49:25Z",
     "createdAt": "2024-10-23T13:08:54Z",
     "topics": [
       "historical-preserve",
@@ -1702,7 +1748,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.6.2",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1724,7 +1770,7 @@
     "stars": 1,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:45Z",
+    "lastPush": "2026-11-06T19:49:25Z",
     "createdAt": "2024-08-23T12:11:13Z",
     "topics": [],
     "license": "Apache-2.0",
@@ -1733,7 +1779,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.6.1",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1755,7 +1801,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:45Z",
+    "lastPush": "2026-11-06T19:49:26Z",
     "createdAt": "2024-09-14T11:54:36Z",
     "topics": [
       "gdpr",
@@ -1769,7 +1815,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "6.0",
-      "wordpressTested": "6.6.1",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "",
       "woocommerceTested": ""
@@ -1791,7 +1837,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:48Z",
+    "lastPush": "2026-11-06T19:49:26Z",
     "createdAt": "2025-01-13T14:22:37Z",
     "topics": [
       "order-history",
@@ -1805,10 +1851,10 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "5.8",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "7.4",
       "woocommerce": "6.0",
-      "woocommerceTested": "9.0"
+      "woocommerceTested": "11.2.2"
     },
     "releasePublishedAt": "2025-01-13T14:49:13Z",
     "releaseUrl": "https://github.com/Open-WP-Club/wp-simple-order-history/releases/tag/1.0.0",
@@ -1827,7 +1873,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-10-13T07:07:48Z",
+    "lastPush": "2026-11-06T19:49:27Z",
     "createdAt": "2024-10-09T12:51:23Z",
     "topics": [
       "blocking",
@@ -1843,7 +1889,7 @@
     "category": "plugin",
     "compatibility": {
       "wordpress": "",
-      "wordpressTested": "",
+      "wordpressTested": "7.1.4",
       "php": "",
       "woocommerce": "",
       "woocommerceTested": ""

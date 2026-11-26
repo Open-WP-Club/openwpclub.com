@@ -48,6 +48,10 @@ pnpm preview   # preview the production build locally
 <td>Fetch plugin + contributor data from GitHub and print a summary</td>
 </tr>
 <tr>
+<td><code>pnpm generate:og</code></td>
+<td>Regenerate social-sharing images for plugins, apps and blog posts</td>
+</tr>
+<tr>
 <td><code>pnpm test</code></td>
 <td>Run unit tests</td>
 </tr>
@@ -76,6 +80,10 @@ fallback supports <code>README.md</code>, <code>readme.md</code>, and <code>READ
 traffic reads retain both the old data and its source date. App descriptions, platforms,
 requirements, icons, and screenshots are maintained in <code>src/data/apps.json</code>;
 repository versions and release assets continue to come from GitHub.</p>
+<p>Social-sharing images are saved in <code>public/og/</code> and copied as-is during normal
+builds. Run <code>pnpm generate:og</code> after changing the catalog, blog content, or
+image designs when you want to refresh them, then commit the resulting files.
+New entries need this step before their social-sharing images become available.</p>
 <p>To check the data first without building:</p>
 <pre><code class="language-bash">pnpm fetch-data
 </code></pre>
@@ -143,3 +151,10 @@ public/          # Static assets (favicon, OG image)
 <li><a href="https://discord.gg/ysBW334DYR">Discord</a></li>
 <li>Email: <a href="mailto:contact@openwpclub.com">contact@openwpclub.com</a></li>
 </ul>
+<h2>Link validation</h2>
+<p><code>astro-broken-links</code> runs at the end of every Astro build. Missing local pages, fragments and assets fail the build; fix the source reference before deploying. Reports are written to <code>.link-audit/report.json</code> and are not committed.</p>
+<pre><code class="language-sh">pnpm build
+# Optional live HTTP audit (slower; successful responses are cached locally):
+CHECK_EXTERNAL_LINKS=1 pnpm build
+</code></pre>
+<p>External endpoints requiring authentication or blocking automated requests (HTTP 401, 403, 418, 429 or 999) are reported as warnings. Other HTTP failures remain errors. No baseline or blanket URL exclusions suppress local broken links.</p>
