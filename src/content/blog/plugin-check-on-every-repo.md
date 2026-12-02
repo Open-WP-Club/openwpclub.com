@@ -1,6 +1,6 @@
 ---
-title: "WordPress Plugin Check Is Now Running on Every Plugin We Maintain"
-description: "We added WordPress.org's official Plugin Check tool to CI across all our plugin repos - here's why, and the standard we're holding ourselves to going forward."
+title: "Plugin Check Now Runs on Every Plugin We Maintain"
+description: "We added WordPress.org's official Plugin Check to CI across all our plugin repos. Here's why, and the standard we hold ourselves to."
 date: 2026-09-13
 author: "Open WP Club"
 tags: ["security", "announcement", "ci-cd"]

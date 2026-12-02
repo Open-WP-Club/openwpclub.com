@@ -21,6 +21,8 @@ export function sanitizeReadme(html: string): string {
     },
     allowedSchemes: ['http', 'https', 'mailto'],
     transformTags: {
+      // The page template already renders the plugin name as the only <h1>.
+      h1: 'h2',
       a: (tagName, attributes) => {
         const corrected = Object.hasOwn(linkCorrections, attributes.href) ? linkCorrections[attributes.href] : undefined;
         return corrected === null ? { tagName: 'span', attribs: {} } : { tagName, attribs: { ...attributes, ...(corrected ? { href: corrected } : {}) } };

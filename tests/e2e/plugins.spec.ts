@@ -3,13 +3,20 @@ import { expect, test } from './fixtures';
 test('plugin categories filter the catalog', async ({ page }) => {
   await page.goto('/plugins/');
 
-  const preOrder = page.locator('a.plugin-card[href="/plugins/wc-pre-order/"]');
-  await expect(preOrder).toBeVisible();
+  // The catalog is paginated, so pick a card that is actually on the first page
+  // instead of relying on a specific plugin staying there.
+  const rankMath = page.getByRole('link', { name: /Rank Math Automation WP/i });
+  const otherCard = page.locator('a.plugin-card:visible:not([href*="rank-math"])').first();
+  await expect(otherCard).toBeVisible();
+  // The catalog script writes the count once it is ready; clicking earlier is ignored.
+  await expect(page.locator('#plugin-count')).toContainText('plugins');
+  const otherHref = await otherCard.getAttribute('href');
+  const preOrder = page.locator(`a.plugin-card[href="${otherHref}"]`);
   const seo = page.getByRole('button', { name: /SEO/ }).first();
   await expect(seo).toBeVisible();
   await seo.click();
 
-  await expect(page.getByRole('link', { name: /Rank Math Automation WP/i })).toBeVisible();
+  await expect(rankMath).toBeVisible();
   await expect(preOrder).toBeHidden();
   await expect(page.locator('#plugin-count')).toContainText('in this category');
 });

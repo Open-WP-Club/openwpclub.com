@@ -9,7 +9,7 @@ export default defineConfig({
   // Do not copy old public/og files over freshly generated social images.
   publicDir: process.env.OPENWP_GENERATE_OG === '1' ? './.cache/empty-public' : './public',
   trailingSlash: 'always',
-  integrations: [sitemap(), icon({ iconDir: 'src/components/icons' }), ...(process.env.OPENWP_GENERATE_OG === '1' ? [] : [brokenLinks({
+  integrations: [sitemap({ filter: (page) => !page.includes('/blog/tag/') }), icon({ iconDir: 'src/components/icons' }), ...(process.env.OPENWP_GENERATE_OG === '1' ? [] : [brokenLinks({
     report: '.link-audit/report.json',
     rules: {
       'http-error': finding =>

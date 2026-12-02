@@ -5,7 +5,7 @@ import Sidebar from '../components/Sidebar.astro';
 import Contact from '../components/Contact.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { getCollection } from 'astro:content';
-import { GITHUB_ORG_URL, DISCORD_URL, CONTACT_EMAIL } from '../lib/config';
+import { GITHUB_ORG_URL, DISCORD_URL } from '../lib/config';
 import issueData from '../data/contribution-issues.json';
 const issues = issueData as { updatedAt: string; items: Array<{ title: string; url: string; repo: string; labels: string[] }> };
 const issueSearch = 'https://github.com/search?q=org%3AOpen-WP-Club+is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22%2Cdocumentation%2C%22help+wanted%22%2Ctesting&type=issues';
@@ -46,15 +46,15 @@ const ways = [
     icon: 'lucide:pen-line',
     title: 'Write for the blog',
     description: 'Got a WordPress story, tutorial, or opinion? We publish guest posts from the community - no editorial gatekeeping.',
-    action: 'Pitch a post',
-    href: `mailto:${CONTACT_EMAIL}?subject=Guest Post Proposal`,
+    action: 'Pitch a post on Discord',
+    href: DISCORD_URL,
   },
   {
     icon: 'lucide:heart',
     title: 'Sponsor',
     description: `We run entirely on contributions. Even small sponsorships help us maintain ${pluginCount}+ plugins and keep everything free for everyone.`,
-    action: 'Contact about sponsoring',
-    href: `mailto:${CONTACT_EMAIL}?subject=Sponsorship Inquiry`,
+    action: 'Chat about sponsoring on Discord',
+    href: DISCORD_URL,
   },
   {
     icon: 'lucide:sparkles',
@@ -74,8 +74,8 @@ const steps = [
 ---
 
 <BaseLayout
-  title="How to Join - Open WP Club"
-  description="Join Open WP Club - contribute code, report bugs, write docs, or help the community. No applications, no gatekeeping. Find a contribution that suits your skills."
+  title="How to Join | Open WP Club"
+  description="Join Open WP Club: contribute code, report bugs, write docs or help the community. No applications, no gatekeeping."
 >
   <Breadcrumbs items={[{ label: 'How to Join' }]} />
 
@@ -219,14 +219,14 @@ const steps = [
                 ))}
               </ul>
               <p>
-                If that sounds like your plugin, reach out. We'll review it together and help with the migration - no red tape.
+                If that sounds like your plugin, reach out on Discord. We'll review it together and help with the migration - no red tape.
               </p>
             </div>
             <a
-              href={`mailto:${CONTACT_EMAIL}?subject=Plugin Migration Inquiry`}
+              href={DISCORD_URL} target="_blank" rel="noopener noreferrer"
               class="mt-6 inline-flex items-center text-sm font-medium text-blue-500 hover:text-blue-600 transition-colors"
             >
-              Get in touch about migrating
+              Talk to us about migrating on Discord
               <Icon name="lucide:arrow-right" class="ml-1 size-4" />
             </a>
           </div>

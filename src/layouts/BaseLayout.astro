@@ -12,6 +12,7 @@ interface Props {
   ogType?: string;
   ogImage?: string;
   jsonLd?: Record<string, unknown>;
+  noindex?: boolean;
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
@@ -22,6 +23,7 @@ const {
   ogType = 'website',
   ogImage = new URL('/og-image.png', Astro.site).toString(),
   jsonLd,
+  noindex = false,
 } = Astro.props;
 
 const orgSchema = {
@@ -95,7 +97,7 @@ const orgSchema = {
     <meta name="twitter:image" content={ogImage} />
 
     <!-- Robots -->
-    <meta name="robots" content="index, follow" />
+    <meta name="robots" content={noindex ? 'noindex, follow' : 'index, follow'} />
 
     <!-- Social verification -->
     <link rel="me" href={GITHUB_ORG_URL} />

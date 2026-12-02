@@ -9,3 +9,9 @@ it('fixes dead upstream support links while preserving text and sanitizing unsaf
   expect(html).not.toContain('<script');
   expect(html).not.toContain('onerror');
 });
+
+it('demotes README headings so the page keeps a single h1', () => {
+  const html = sanitizeReadme('<h1>PurgeKit</h1><h2>Install</h2>');
+  expect(html).not.toContain('<h1');
+  expect(html).toContain('<h2>PurgeKit</h2>');
+});

@@ -170,7 +170,6 @@ MIT - see [LICENSE](LICENSE) for details.
 
 - [GitHub](https://github.com/Open-WP-Club)
 - [Discord](https://discord.gg/ysBW334DYR)
-- Email: contact@openwpclub.com
 
 
 ## Link validation

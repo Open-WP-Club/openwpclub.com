@@ -39,6 +39,8 @@ test('catalog search filters apps', async ({ page }) => {
 
 test('app categories filter desktop and mobile products', async ({ page }) => {
   await page.goto('/apps/');
+  // The catalog script fills the count once it is ready; clicking earlier is ignored.
+  await expect(page.locator('#app-count')).toHaveText('2 apps');
 
   await page.getByRole('button', { name: /Desktop/ }).first().click();
   await expect(page.getByRole('link', { name: /StoreOS/ })).toBeVisible();

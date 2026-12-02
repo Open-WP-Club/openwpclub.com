@@ -1,0 +1,79 @@
+---
+import { Icon } from 'astro-icon/components';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../../components/Breadcrumbs.astro';
+import PluginCard from '../../../components/PluginCard.astro';
+import { pluginCategoryMap } from '../../../lib/categories';
+import { truncateDescription } from '../../../lib/seo';
+import { getPluginBadgeThresholds, pluginIsNew, pluginIsPopular } from '../../../lib/plugin-utils';
+
+const intros: Record<string, string> = {
+  woocommerce: 'Free, open-source WooCommerce plugins for pre-orders, local pickup, phone orders, stock alerts, order history and more, with no premium tier.',
+  admin: 'Free, open-source WordPress admin tools for bulk operations, cleanup, staging and a calmer dashboard.',
+  security: 'Free, open-source WordPress plugins for blocking, access restrictions and sensitive-data handling.',
+  seo: 'Free, open-source WordPress SEO plugins and Rank Math automation tools.',
+  users: 'Free, open-source WordPress plugins for user search, roles and customer management.',
+  content: 'Free, open-source WordPress plugins for forms, search, Markdown, llms.txt and content integrations.',
+};
+
+export async function getStaticPaths() {
+  const all = (await getCollection('plugins')).filter((p) => p.data.category === 'plugin');
+  const { thirtyDaysAgo, starThreshold } = getPluginBadgeThresholds(all);
+  return Object.entries(pluginCategoryMap).map(([key, category]) => ({
+    params: { category: key },
+    props: {
+      key,
+      category,
+      thirtyDaysAgo,
+      starThreshold,
+      plugins: all
+        .filter((p) => p.data.topics.some((t) => category.keywords.includes(t.toLowerCase())))
+        .sort((a, b) => new Date(b.data.lastPush || 0).getTime() - new Date(a.data.lastPush || 0).getTime()),
+    },
+  }));
+}
+
+const { key, category, plugins, thirtyDaysAgo, starThreshold } = Astro.props;
+const intro = intros[key] || `Free, open-source ${category.label} plugins for WordPress.`;
+const title = `Free ${category.label} WordPress Plugins | Open WP Club`;
+const description = truncateDescription(`${plugins.length} ${intro}`);
+---
+
+<BaseLayout title={title} description={description}>
+  <Breadcrumbs items={[{ label: 'Plugins', href: '/plugins/' }, { label: category.label }]} />
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10">
+    <div class="mb-8">
+      <h1 class="text-3xl font-bold text-gray-900 dark:text-white tracking-tight">{category.label} plugins</h1>
+      <p class="mt-2 max-w-3xl text-gray-600 dark:text-gray-400">{intro}</p>
+      <p class="mt-1 text-sm text-gray-500">{plugins.length} plugin{plugins.length !== 1 ? 's' : ''}</p>
+    </div>
+
+    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      {plugins.map((plugin) => (
+        <PluginCard
+          slug={plugin.id}
+          name={plugin.data.name}
+          description={plugin.data.description}
+          version={plugin.data.version}
+          stars={plugin.data.stars}
+          lastPush={plugin.data.lastPush}
+          downloads={plugin.data.downloads}
+          language={plugin.data.language}
+          isNew={pluginIsNew(plugin.data.lastPush, thirtyDaysAgo)}
+          isPopular={pluginIsPopular(plugin.data.stars, starThreshold)}
+        />
+      ))}
+    </div>
+
+    <nav class="mt-12" aria-label="Other plugin categories">
+      <h2 class="text-lg font-semibold text-gray-900 dark:text-white mb-3">More categories</h2>
+      <ul class="flex flex-wrap gap-2">
+        {Object.entries(pluginCategoryMap).filter(([k]) => k !== key).map(([k, c]) => (
+          <li><a href={`/plugins/category/${k}/`} class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-blue-300"><Icon name={c.icon} class="w-4 h-4" />{c.label}</a></li>
+        ))}
+        <li><a href="/plugins/" class="inline-flex items-center px-3 py-1.5 rounded-full text-sm border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300">All plugins</a></li>
+      </ul>
+    </nav>
+  </div>
+</BaseLayout>

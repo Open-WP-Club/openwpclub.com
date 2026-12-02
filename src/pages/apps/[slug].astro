@@ -33,7 +33,8 @@ const readmePath = `src/data/readmes/${app.id}.html`;
 let safeReadmeHtml = `<p>No README available. Visit the <a href="${githubUrl}">GitHub repository</a> for more information.</p>`;
 if (existsSync(readmePath)) {
   try {
-    safeReadmeHtml = readFileSync(readmePath, 'utf-8');
+    // The page template already renders the app name as the only <h1>.
+    safeReadmeHtml = readFileSync(readmePath, 'utf-8').replace(/<(\/?)h1(?=[\s>])/gi, '<$1h2');
   } catch (e) {
     console.warn(`[apps/${app.id}] Failed to read README: ${(e as Error).message}`);
   }

@@ -26,7 +26,7 @@
 <li><strong>Admin bar</strong> "Purge this page" and a "Purge cache" row action in post lists.</li>
 </ul>
 <h3>Supported layers</h3>
-<p>Object cache, PHP OPcache and APCu (opt-in), database transients (opt-in), WP Rocket, LiteSpeed Cache, W3 Total Cache, WP Super Cache, WP Fastest Cache, Cache Enabler, WP-Optimize, FlyingPress, Swift Performance, Breeze, Nginx Helper, Nginx FastCGI cache, Varnish, SiteGround, WP Engine, Kinsta, SpinupWP, Pantheon, Cloudflare, Fastly, Bunny CDN, KeyCDN, Sucuri and a custom webhook. Elementor, Divi, Beaver Builder, Autoptimize, Perfmatters and Oxygen (universal CSS) files can be cleared too (opt-in).</p>
+<p>Object cache, PHP OPcache and APCu (opt-in), database transients (opt-in), WP Rocket, LiteSpeed Cache, W3 Total Cache, WP Super Cache, WP Fastest Cache, Cache Enabler, WP-Optimize, FlyingPress, Swift Performance, Breeze, Nginx Helper, Nginx FastCGI cache, Varnish, SiteGround, WP Engine, Kinsta, SpinupWP, Pantheon, Hummingbird, NitroPack, Cloudflare, Amazon CloudFront, Fastly, Bunny CDN, CDN77, KeyCDN, Sucuri and a custom webhook. Elementor, Divi, Beaver Builder, Autoptimize, Perfmatters and Oxygen (universal CSS) files can be cleared too (opt-in).</p>
 <h2>Install</h2>
 <ol>
 <li>Download or build <code>purgekit.zip</code> (see <a href="#development">Development</a>) and upload it in Plugins → Add New.</li>
@@ -71,8 +71,18 @@ wp purgekit warm
 <pre><code class="language-bash">curl -X POST https://example.com/wp-json/purgekit/v1/webhook/flush \
   -H "X-PurgeKit-Key: &lt;key&gt;" \
   -H "Content-Type: application/json" \
-  -d '{"urls":["https://example.com/page/"]}'   # body optional; omit to purge everything
+  -d '{"urls":["https://example.com/page/"]}'   # or '{"all":true}' to purge everything
 </code></pre>
+<p>A request must say what to purge: <code>urls</code>, or <code>"all": true</code>. A body with neither is refused (400), so a deploy script with a typo cannot empty the cache. Callers that relied on the empty body can restore the old behaviour with <code>add_filter( 'purgekit_webhook_allow_empty', '__return_true' );</code>.</p>
+<p>After 10 wrong keys from one address the webhook answers 429 for 15 minutes.</p>
+<p><strong>Signed requests.</strong> Instead of sending the key, sign the request so it cannot be replayed:</p>
+<pre><code class="language-bash">BODY='{"all":true}'; TS=$(date +%s)
+SIG="sha256=$(printf '%s.%s' "$TS" "$BODY" | openssl dgst -sha256 -hmac "&lt;key&gt;" | sed 's/^.* //')"
+curl -X POST https://example.com/wp-json/purgekit/v1/webhook/flush \
+  -H "X-PurgeKit-Timestamp: $TS" -H "X-PurgeKit-Signature: $SIG" \
+  -H "Content-Type: application/json" -d "$BODY"
+</code></pre>
+<p>A signature is valid for 5 minutes and only once.</p>
 <h3>Developer hooks</h3>
 <table>
 <thead>

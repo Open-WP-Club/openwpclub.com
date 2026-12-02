@@ -43,7 +43,7 @@ const categoryKeywordsJson = Object.fromEntries(
 const { thirtyDaysAgo, starThreshold } = getPluginBadgeThresholds(sorted);
 ---
 
-<BaseLayout title="All Plugins - Open WP Club" description={`${sorted.length} free, open-source WordPress plugins. Browse the full catalog, sorted by most recently updated.`}>
+<BaseLayout title="Free WordPress & WooCommerce Plugins | Open WP Club" description={`${sorted.length} free, open-source WordPress and WooCommerce plugins with no paywalls. Browse the full catalog by category, tag or latest update.`}>
   <Breadcrumbs items={[{ label: 'Plugins' }]} />
 
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-10">
@@ -53,6 +53,11 @@ const { thirtyDaysAgo, starThreshold } = getPluginBadgeThresholds(sorted);
       <h1 class="text-3xl font-bold text-gray-900 dark:text-white tracking-tight">Plugins</h1>
       <p class="mt-1 text-gray-500 dark:text-gray-400">{sorted.length} free, open-source WordPress plugins</p>
       <p class="mt-2 text-xs text-gray-400 dark:text-gray-500"><DataFreshness /></p>
+      <nav class="mt-4 flex flex-wrap gap-2" aria-label="Browse plugins by category">
+        {Object.entries(categoryMap).map(([key, cat]) => (
+          <a href={`/plugins/category/${key}/`} class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-sm border border-gray-200 dark:border-gray-700 text-gray-700 dark:text-gray-300 hover:border-blue-300 transition-colors"><Icon name={cat.icon} class="w-4 h-4" />{cat.label}</a>
+        ))}
+      </nav>
     </div>
 
     <div class="flex gap-8 items-start">
@@ -225,7 +230,7 @@ const { thirtyDaysAgo, starThreshold } = getPluginBadgeThresholds(sorted);
   import { debounce } from '../../lib/debounce';
   import { filterItems, sortItems, updateFilterButtons } from '../../lib/catalog-filter';
 
-  document.addEventListener('astro:page-load', () => {
+  function initializePluginCatalog() {
     const search = document.getElementById('plugin-search') as HTMLInputElement | null;
     const searchMobile = document.getElementById('plugin-search-mobile') as HTMLInputElement | null;
     const sort = document.getElementById('plugin-sort') as HTMLSelectElement | null;
@@ -238,7 +243,8 @@ const { thirtyDaysAgo, starThreshold } = getPluginBadgeThresholds(sorted);
     const sentinel = document.getElementById('load-more-sentinel');
     const filterBtns = document.querySelectorAll('.category-btn') as NodeListOf<HTMLButtonElement>;
     const filterBtnsMobile = document.querySelectorAll('.category-btn-mobile') as NodeListOf<HTMLButtonElement>;
-    if (!grid || !countEl || !noResults) return;
+    if (!grid || !countEl || !noResults || grid.dataset.catalogReady) return;
+    grid.dataset.catalogReady = 'true';
 
     const items = [...grid.querySelectorAll('.plugin-item')] as HTMLElement[];
     const categoryKeywords = (window as any).__categoryKeywords as Record<string, string[]>;
@@ -355,5 +361,9 @@ const { thirtyDaysAgo, starThreshold } = getPluginBadgeThresholds(sorted);
     updateFilterButtons(filterBtns, filterBtnsMobile, activeCategory);
 
     update(false);
-  });
+  }
+
+  // astro:page-load can fire before this module runs, which left the catalog unfiltered.
+  document.addEventListener('astro:page-load', initializePluginCatalog);
+  initializePluginCatalog();
 </script>

@@ -174,11 +174,11 @@
         "name": "client-fluent-submissions.zip",
         "url": "https://github.com/Open-WP-Club/better-viewer-fluent-forms/releases/download/1.1.7/client-fluent-submissions.zip",
         "size": 26754,
-        "downloadCount": 11,
+        "downloadCount": 12,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 11
+    "releaseDownloads": 12
   },
   {
     "id": "bulk-order-editor",
@@ -284,11 +284,11 @@
         "name": "WP-eu-vat.zip",
         "url": "https://github.com/Open-WP-Club/eu-vat-wp/releases/download/1.0.0/WP-eu-vat.zip",
         "size": 11461,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 10
+    "releaseDownloads": 11
   },
   {
     "id": "fulfill-for-woocommerce",
@@ -316,11 +316,11 @@
         "name": "FulFill-0.1.0.apk",
         "url": "https://github.com/Open-WP-Club/FulFill-for-WooCommerce/releases/download/0.1.0/FulFill-0.1.0.apk",
         "size": 41190234,
-        "downloadCount": 17,
+        "downloadCount": 18,
         "contentType": "application/vnd.android.package-archive"
       }
     ],
-    "releaseDownloads": 17,
+    "releaseDownloads": 18,
     "platforms": [
       "android"
     ],
@@ -377,11 +377,11 @@
         "name": "google-scholar-wp.zip",
         "url": "https://github.com/Open-WP-Club/google-scholar-wp/releases/download/1.7.0/google-scholar-wp.zip",
         "size": 84127,
-        "downloadCount": 15,
+        "downloadCount": 18,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 15
+    "releaseDownloads": 18
   },
   {
     "id": "gravity-forms-shopify-integration",
@@ -458,11 +458,11 @@
         "name": "inventory-alerts-woo.zip",
         "url": "https://github.com/Open-WP-Club/inventory-alerts-woo/releases/download/1.2.0/inventory-alerts-woo.zip",
         "size": 13217,
-        "downloadCount": 14,
+        "downloadCount": 15,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 14
+    "releaseDownloads": 15
   },
   {
     "id": "inventory-insights-woocommerce",
@@ -504,11 +504,11 @@
         "name": "inventory-insights-woocommerce.zip",
         "url": "https://github.com/Open-WP-Club/inventory-insights-woocommerce/releases/download/1.4.0/inventory-insights-woocommerce.zip",
         "size": 26097,
-        "downloadCount": 11,
+        "downloadCount": 13,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 11
+    "releaseDownloads": 13
   },
   {
     "id": "last-user-orders-by-roles",
@@ -585,11 +585,11 @@
         "name": "llms-txt-for-wp.zip",
         "url": "https://github.com/Open-WP-Club/llms-txt-for-wp/releases/download/1.1.0/llms-txt-for-wp.zip",
         "size": 91807,
-        "downloadCount": 21,
+        "downloadCount": 22,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 21
+    "releaseDownloads": 22
   },
   {
     "id": "local-pickup-woocommerce",
@@ -630,11 +630,11 @@
         "name": "local-pickup-woocommerce.zip",
         "url": "https://github.com/Open-WP-Club/local-pickup-woocommerce/releases/download/1.2.0/local-pickup-woocommerce.zip",
         "size": 23575,
-        "downloadCount": 13,
+        "downloadCount": 14,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 13
+    "releaseDownloads": 14
   },
   {
     "id": "logo-link-wp",
@@ -674,11 +674,11 @@
         "name": "logo-link-wp.zip",
         "url": "https://github.com/Open-WP-Club/logo-link-wp/releases/download/1.3.0/logo-link-wp.zip",
         "size": 18916,
-        "downloadCount": 21,
+        "downloadCount": 22,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 21
+    "releaseDownloads": 22
   },
   {
     "id": "multi-store-sync-for-woocommerce",
@@ -721,11 +721,11 @@
         "name": "wc-multi-store-sync-5.5.0.zip",
         "url": "https://github.com/Open-WP-Club/multi-store-sync-for-woocommerce/releases/download/5.5.0/wc-multi-store-sync-5.5.0.zip",
         "size": 560213,
-        "downloadCount": 5,
+        "downloadCount": 6,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 5
+    "releaseDownloads": 6
   },
   {
     "id": "opengraph-svg-generator-wp",
@@ -770,7 +770,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-11-22T12:39:27Z",
+    "lastPush": "2026-11-29T13:29:00Z",
     "createdAt": "2025-05-19T19:01:14Z",
     "topics": [],
     "license": "MIT",
@@ -846,11 +846,11 @@
         "name": "order-printing-woocommerce-1.3.0.zip",
         "url": "https://github.com/Open-WP-Club/order-printing-woocommerce/releases/download/1.3.0/order-printing-woocommerce-1.3.0.zip",
         "size": 4543910,
-        "downloadCount": 11,
+        "downloadCount": 12,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 11
+    "releaseDownloads": 12
   },
   {
     "id": "payment-method-highlighter-for-woocommerce",
@@ -890,11 +890,11 @@
         "name": "payment-method-highlighter-for-woocommerce.zip",
         "url": "https://github.com/Open-WP-Club/payment-method-highlighter-for-wooCommerce/releases/download/1.4.0/payment-method-highlighter-for-woocommerce.zip",
         "size": 26762,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 10
+    "releaseDownloads": 11
   },
   {
     "id": "phone-order-woo",
@@ -929,11 +929,11 @@
         "name": "phone-order-woo.zip",
         "url": "https://github.com/Open-WP-Club/phone-order-woo/releases/download/2.0.1/phone-order-woo.zip",
         "size": 58029,
-        "downloadCount": 5,
+        "downloadCount": 6,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 5
+    "releaseDownloads": 6
   },
   {
     "id": "plugin-hub",
@@ -968,11 +968,11 @@
         "name": "plugin-hub.zip",
         "url": "https://github.com/Open-WP-Club/plugin-hub/releases/download/1.8.0/plugin-hub.zip",
         "size": 124965,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 8
+    "releaseDownloads": 9
   },
   {
     "id": "plugins-showcase-wp",
@@ -1043,11 +1043,11 @@
         "name": "Priority-Processing-WooCommerce.zip",
         "url": "https://github.com/Open-WP-Club/Priority-Processing-WooCommerce/releases/download/1.9.2/Priority-Processing-WooCommerce.zip",
         "size": 93524,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 8
+    "releaseDownloads": 9
   },
   {
     "id": "product-health-check-woocommerce",
@@ -1088,17 +1088,17 @@
         "name": "product-health-check-woocommerce-1.1.1.zip",
         "url": "https://github.com/Open-WP-Club/product-health-check-woocommerce/releases/download/1.1.1/product-health-check-woocommerce-1.1.1.zip",
         "size": 18272,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 10
+    "releaseDownloads": 11
   },
   {
     "id": "purgekit",
     "name": "PurgeKit",
     "description": "One control centre for every cache layer on a WordPress site. PurgeKit notices when your site changes, purges your cache plugin, host cache, Varnish and CDN in the right order (inside to outside), then warms the cache again.",
-    "version": "0.4.0",
+    "version": "0.5.0",
     "downloads": "",
     "rating": "",
     "githubUrl": "https://github.com/Open-WP-Club/PurgeKit",
@@ -1106,7 +1106,7 @@
     "stars": 0,
     "forks": 0,
     "openIssues": 0,
-    "lastPush": "2026-11-26T08:11:13Z",
+    "lastPush": "2026-11-30T15:59:19Z",
     "createdAt": "2026-11-24T14:05:26Z",
     "topics": [
       "cache-cleaner",
@@ -1127,18 +1127,18 @@
       "woocommerce": "",
       "woocommerceTested": ""
     },
-    "releasePublishedAt": "2026-11-26T08:12:32Z",
-    "releaseUrl": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.4.0",
+    "releasePublishedAt": "2026-11-30T16:00:17Z",
+    "releaseUrl": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.5.0",
     "releaseAssets": [
       {
-        "name": "purgekit-0.4.0.zip",
-        "url": "https://github.com/Open-WP-Club/PurgeKit/releases/download/0.4.0/purgekit-0.4.0.zip",
-        "size": 223796,
-        "downloadCount": 7,
+        "name": "purgekit-0.5.0.zip",
+        "url": "https://github.com/Open-WP-Club/PurgeKit/releases/download/0.5.0/purgekit-0.5.0.zip",
+        "size": 232530,
+        "downloadCount": 6,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 7
+    "releaseDownloads": 6
   },
   {
     "id": "rank-math-automation-wp",
@@ -1248,11 +1248,11 @@
         "name": "woocommerce-sku-auto-2.2.2.zip",
         "url": "https://github.com/Open-WP-Club/sku-auto-woocommerce/releases/download/2.2.2/woocommerce-sku-auto-2.2.2.zip",
         "size": 43285,
-        "downloadCount": 18,
+        "downloadCount": 20,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 18
+    "releaseDownloads": 20
   },
   {
     "id": "smart-product-export-woo",
@@ -1287,11 +1287,11 @@
         "name": "smart-product-export.zip",
         "url": "https://github.com/Open-WP-Club/smart-product-export-woo/releases/download/1.1.0/smart-product-export.zip",
         "size": 19728,
-        "downloadCount": 16,
+        "downloadCount": 17,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 16
+    "releaseDownloads": 17
   },
   {
     "id": "spam-user-detective-wp",
@@ -1326,11 +1326,11 @@
         "name": "spam-user-detective-wp.zip",
         "url": "https://github.com/Open-WP-Club/spam-user-detective-wp/releases/download/1.5.7/spam-user-detective-wp.zip",
         "size": 59306,
-        "downloadCount": 18,
+        "downloadCount": 20,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 18
+    "releaseDownloads": 20
   },
   {
     "id": "stageguard",
@@ -1429,67 +1429,67 @@
         "name": "storeos-1.0.3.x86_64.rpm",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/storeos-1.0.3.x86_64.rpm",
         "size": 92584153,
-        "downloadCount": 17,
+        "downloadCount": 18,
         "contentType": "application/x-redhat-package-manager"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce-1.0.3-arm64-mac.zip",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce-1.0.3-arm64-mac.zip",
         "size": 133427511,
-        "downloadCount": 17,
+        "downloadCount": 18,
         "contentType": "application/zip"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce-1.0.3-arm64.dmg",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce-1.0.3-arm64.dmg",
         "size": 133206747,
-        "downloadCount": 19,
+        "downloadCount": 20,
         "contentType": "application/x-apple-diskimage"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce-1.0.3-mac.zip",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce-1.0.3-mac.zip",
         "size": 135268330,
-        "downloadCount": 16,
+        "downloadCount": 17,
         "contentType": "application/zip"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce-1.0.3.AppImage",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce-1.0.3.AppImage",
         "size": 141137568,
-        "downloadCount": 17,
+        "downloadCount": 18,
         "contentType": "application/octet-stream"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce-1.0.3.dmg",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce-1.0.3.dmg",
         "size": 135020457,
-        "downloadCount": 18,
+        "downloadCount": 19,
         "contentType": "application/x-apple-diskimage"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.1.0.3.exe",
         "size": 108474932,
-        "downloadCount": 21,
+        "downloadCount": 22,
         "contentType": "application/x-msdos-program"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "size": 206384923,
-        "downloadCount": 24,
+        "downloadCount": 26,
         "contentType": "application/x-msdos-program"
       },
       {
         "name": "storeos_1.0.3_amd64.deb",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/storeos_1.0.3_amd64.deb",
         "size": 107236304,
-        "downloadCount": 18,
+        "downloadCount": 19,
         "contentType": "application/x-debian-package"
       }
     ],
-    "releaseDownloads": 167,
+    "releaseDownloads": 177,
     "platforms": [
       "windows",
       "macos",
@@ -1543,11 +1543,11 @@
         "name": "taxonomy-showcase-woocommerce-1.2.3.zip",
         "url": "https://github.com/Open-WP-Club/taxonomy-showcase-WooCommerce/releases/download/1.2.3/taxonomy-showcase-woocommerce-1.2.3.zip",
         "size": 23067,
-        "downloadCount": 10,
+        "downloadCount": 11,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 10
+    "releaseDownloads": 11
   },
   {
     "id": "team-manager-wordpress",
@@ -1613,11 +1613,11 @@
         "name": "User-Self-Delete.zip",
         "url": "https://github.com/Open-WP-Club/User-Self-Delete/releases/download/2.1.0/User-Self-Delete.zip",
         "size": 36446,
-        "downloadCount": 8,
+        "downloadCount": 9,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 8
+    "releaseDownloads": 9
   },
   {
     "id": "wc-pre-order",

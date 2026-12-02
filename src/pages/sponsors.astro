@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import SponsorshipPlacements from '../components/SponsorshipPlacements.astro';
 import { sponsorshipTiers } from '../lib/sponsorship';
-import { CONTACT_EMAIL, SPONSOR_URL } from '../lib/config';
+import { DISCORD_URL, SPONSOR_URL } from '../lib/config';
 ---
 <BaseLayout title="Sponsors - Open WP Club" description="Support free WordPress software. Meet our supporters and sponsor our website, plugin READMEs and Plugin Hub.">
   <Breadcrumbs items={[{ label: 'Sponsors' }]} />
@@ -23,7 +23,7 @@ import { CONTACT_EMAIL, SPONSOR_URL } from '../lib/config';
             <h3 class="text-xl font-semibold text-gray-900 dark:text-white">{tier.name}</h3>
             <p class="mt-2 font-semibold text-blue-500">{tier.price}</p>
             <ul class="mt-5 list-disc pl-5 space-y-3 text-sm text-gray-600 dark:text-gray-400">{tier.perks.map((perk) => <li>{perk}</li>)}</ul>
-            <a class="mt-6 inline-block font-medium text-blue-500" href={`mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent(`${tier.name} sponsorship`)}`}>Discuss sponsorship →</a>
+            <a class="mt-6 inline-block font-medium text-blue-500" href={DISCORD_URL} target="_blank" rel="noopener noreferrer">Discuss sponsorship on Discord →</a>
           </article>)}
         </div>
       </div>

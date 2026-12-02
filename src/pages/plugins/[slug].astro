@@ -6,6 +6,8 @@ import { Icon } from 'astro-icon/components';
 import GitHubIcon from '../../components/icons/GitHubIcon.astro';
 import PluginCard from '../../components/PluginCard.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { pluginMetaDescription, pluginTitle } from '../../lib/seo';
+import { buildPluginFaq, faqSchema } from '../../lib/plugin-faq';
 import Sidebar from '../../components/Sidebar.astro';
 import Breadcrumbs from '../../components/Breadcrumbs.astro';
 import DataFreshness from '../../components/DataFreshness.astro';
@@ -113,6 +115,8 @@ const categoryMap: Record<string, string> = {
   tool: 'DeveloperApplication',
 };
 
+const faqItems = buildPluginFaq({ name, description, license, githubUrl, wpCliCommand, compatibility });
+
 const softwareSchema = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
@@ -127,7 +131,7 @@ const softwareSchema = {
 };
 ---
 
-<BaseLayout title={`${name} - Open WP Club`} description={description} ogType="website" ogImage={new URL(`/og/plugin/${plugin.id}.png`, Astro.site).toString()} jsonLd={softwareSchema}>
+<BaseLayout title={pluginTitle(name, plugin.data.topics)} description={pluginMetaDescription(description, name)} ogType="website" ogImage={new URL(`/og/plugin/${plugin.id}.png`, Astro.site).toString()} jsonLd={{ '@context': 'https://schema.org', '@graph': [(({ '@context': _c, ...rest }) => rest)(softwareSchema), faqSchema(faqItems)] }}>
   <Breadcrumbs items={[{ label: 'Plugins', href: '/plugins/' }, { label: name }]} />
 
   <!-- Header -->
@@ -211,6 +215,17 @@ const softwareSchema = {
             <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-6 pb-4 border-b border-gray-200 dark:border-gray-700">README</h2>
             <div class="prose dark:prose-invert max-w-none" set:html={processedHtml} />
           </div>
+          <section class="bg-white dark:bg-gray-800 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 p-6 sm:p-8" aria-labelledby="faq-heading">
+            <h2 id="faq-heading" class="text-xl font-semibold text-gray-900 dark:text-white mb-4">Frequently asked questions</h2>
+            <div class="divide-y divide-gray-200 dark:divide-gray-700">
+              {faqItems.map((item) => (
+                <details class="group py-3">
+                  <summary class="cursor-pointer font-medium text-gray-900 dark:text-white">{item.question}</summary>
+                  <p class="mt-2 text-gray-600 dark:text-gray-400">{item.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
         </div>
 
         <!-- Sidebar -->

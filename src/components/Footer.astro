@@ -5,8 +5,7 @@ import GitHubIcon from './icons/GitHubIcon.astro';
 import DiscordIcon from './icons/DiscordIcon.astro';
 import TwitterIcon from './icons/TwitterIcon.astro';
 import HeartIcon from './icons/HeartIcon.astro';
-import MailIcon from './icons/MailIcon.astro';
-import { GITHUB_ORG_URL, DISCORD_URL, SPONSOR_URL, CONTACT_EMAIL, TWITTER_URL } from '../lib/config';
+import { GITHUB_ORG_URL, DISCORD_URL, SPONSOR_URL, TWITTER_URL } from '../lib/config';
 import DataFreshness from './DataFreshness.astro';
 import pluginsData from '../data/plugins.json';
 
@@ -110,12 +109,6 @@ const buildDate = lastUpdated
               </a>
             </li>
           )}
-          <li>
-            <a href={`mailto:${CONTACT_EMAIL}`} class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
-              <MailIcon class="size-4" />
-              Contact
-            </a>
-          </li>
           <li>
             <a href={`${GITHUB_ORG_URL}/.github/issues`} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
               <Icon name="lucide:circle-alert" class="size-4" />

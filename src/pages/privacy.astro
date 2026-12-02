@@ -2,7 +2,7 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Sidebar from '../components/Sidebar.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
-import { CONTACT_EMAIL } from '../lib/config';
+import { DISCORD_URL } from '../lib/config';
 ---
 
 <BaseLayout
@@ -55,7 +55,7 @@ import { CONTACT_EMAIL } from '../lib/config';
 
             <h3>Information you provide</h3>
             <p>
-              If you contact us via email, join our Discord, or subscribe to our newsletter, you voluntarily provide information such as your email address or username. We use this only for the purpose you provided it.
+              If you join our Discord or subscribe to our newsletter, you voluntarily provide information such as your username or email address. We use this only for the purpose you provided it.
             </p>
 
             <h2>What we don't collect</h2>
@@ -88,7 +88,7 @@ import { CONTACT_EMAIL } from '../lib/config';
 
             <h2>Contact</h2>
             <p>
-              If you have questions about this privacy policy, contact us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
+              If you have questions about this privacy policy, reach us on <a href={DISCORD_URL} target="_blank" rel="noopener noreferrer">our Discord server</a>.
             </p>
 
           </div>

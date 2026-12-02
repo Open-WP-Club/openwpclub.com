@@ -1,8 +1,8 @@
 ---
 import SponsorshipPlacements from './SponsorshipPlacements.astro';
 import HeartIcon from './icons/HeartIcon.astro';
-import MailIcon from './icons/MailIcon.astro';
-import { SPONSOR_URL, CONTACT_EMAIL } from '../lib/config';
+import DiscordIcon from './icons/DiscordIcon.astro';
+import { SPONSOR_URL, DISCORD_URL } from '../lib/config';
 ---
 
 <section class="py-20 bg-gradient-to-br from-amber-50 via-white to-amber-50 dark:from-amber-950/20 dark:via-gray-900 dark:to-amber-950/20">
@@ -25,11 +25,11 @@ import { SPONSOR_URL, CONTACT_EMAIL } from '../lib/config';
         </a>
       )}
       <a
-        href={`mailto:${CONTACT_EMAIL}?subject=Sponsorship Inquiry`}
+        href={DISCORD_URL} target="_blank" rel="noopener noreferrer"
         class={`inline-flex items-center px-8 py-4 text-base font-medium rounded-lg shadow-lg hover:shadow-xl transform hover:-translate-y-0.5 transition-all duration-200 ${SPONSOR_URL ? 'text-amber-700 dark:text-amber-300 bg-white dark:bg-gray-800 border border-amber-200 dark:border-amber-700 hover:bg-amber-50 dark:hover:bg-gray-700' : 'text-white bg-amber-500 hover:bg-amber-600'}`}
       >
-        <MailIcon class="size-5 mr-3" />
-        Get in touch
+        <DiscordIcon class="size-5 mr-3" />
+        Chat with us on Discord
       </a>
     </div>
     <p class="mt-6 text-sm text-gray-500 dark:text-gray-500">

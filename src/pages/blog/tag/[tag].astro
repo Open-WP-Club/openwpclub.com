@@ -23,6 +23,7 @@ const { tag, posts } = Astro.props;
 <BaseLayout
   title={`#${tag} - Blog - Open WP Club`}
   description={`Blog posts tagged with "${tag}".`}
+  noindex
 >
   <section class="pt-32 pb-20 bg-gradient-to-br from-blue-50 to-white dark:from-gray-900 dark:to-gray-950">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
