@@ -846,11 +846,11 @@
         "name": "order-printing-woocommerce-1.3.0.zip",
         "url": "https://github.com/Open-WP-Club/order-printing-woocommerce/releases/download/1.3.0/order-printing-woocommerce-1.3.0.zip",
         "size": 4543910,
-        "downloadCount": 12,
+        "downloadCount": 13,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 12
+    "releaseDownloads": 13
   },
   {
     "id": "payment-method-highlighter-for-woocommerce",
@@ -1471,14 +1471,14 @@
         "name": "StoreOS.-.Built.for.WooCommerce.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.1.0.3.exe",
         "size": 108474932,
-        "downloadCount": 22,
+        "downloadCount": 23,
         "contentType": "application/x-msdos-program"
       },
       {
         "name": "StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "size": 206384923,
-        "downloadCount": 26,
+        "downloadCount": 27,
         "contentType": "application/x-msdos-program"
       },
       {
@@ -1489,7 +1489,7 @@
         "contentType": "application/x-debian-package"
       }
     ],
-    "releaseDownloads": 177,
+    "releaseDownloads": 179,
     "platforms": [
       "windows",
       "macos",
