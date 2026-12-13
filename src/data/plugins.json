@@ -377,11 +377,11 @@
         "name": "google-scholar-wp.zip",
         "url": "https://github.com/Open-WP-Club/google-scholar-wp/releases/download/1.7.0/google-scholar-wp.zip",
         "size": 84127,
-        "downloadCount": 18,
+        "downloadCount": 20,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 18
+    "releaseDownloads": 20
   },
   {
     "id": "gravity-forms-shopify-integration",
@@ -1043,11 +1043,11 @@
         "name": "Priority-Processing-WooCommerce.zip",
         "url": "https://github.com/Open-WP-Club/Priority-Processing-WooCommerce/releases/download/1.9.2/Priority-Processing-WooCommerce.zip",
         "size": 93524,
-        "downloadCount": 9,
+        "downloadCount": 10,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 9
+    "releaseDownloads": 10
   },
   {
     "id": "product-health-check-woocommerce",
@@ -1134,11 +1134,11 @@
         "name": "purgekit-0.5.0.zip",
         "url": "https://github.com/Open-WP-Club/PurgeKit/releases/download/0.5.0/purgekit-0.5.0.zip",
         "size": 232530,
-        "downloadCount": 6,
+        "downloadCount": 7,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 6
+    "releaseDownloads": 7
   },
   {
     "id": "rank-math-automation-wp",
@@ -1478,7 +1478,7 @@
         "name": "StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "url": "https://github.com/Open-WP-Club/StoreOS/releases/download/1.0.3/StoreOS.-.Built.for.WooCommerce.Setup.1.0.3.exe",
         "size": 206384923,
-        "downloadCount": 27,
+        "downloadCount": 28,
         "contentType": "application/x-msdos-program"
       },
       {
@@ -1489,7 +1489,7 @@
         "contentType": "application/x-debian-package"
       }
     ],
-    "releaseDownloads": 179,
+    "releaseDownloads": 180,
     "platforms": [
       "windows",
       "macos",
