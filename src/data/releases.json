@@ -1,11 +1,11 @@
 [
   {
     "repo": "purgekit",
-    "name": "0.5.0",
-    "version": "0.5.0",
-    "publishedAt": "2026-11-30T16:00:17Z",
-    "url": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.5.0",
-    "notes": "## PurgeKit 0.5.0\n\n- release 0.5.0: safer deploy webhook, new layers, dashboard and queue improvements\n\n### Installation\nDownload `purgekit-0.5.0.zip` and upload it via **Plugins → Add New → Upload Plugin**.\n",
+    "name": "0.7.2",
+    "version": "0.7.2",
+    "publishedAt": "2026-12-15T16:44:18Z",
+    "url": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.7.2",
+    "notes": "## PurgeKit 0.7.2\n\n- release 0.7.2: fix code style that stopped the 0.7.1 build\n\n### Installation\nDownload `purgekit-0.7.2.zip` and upload it via **Plugins → Add New → Upload Plugin**.\n",
     "category": "plugin"
   },
   {

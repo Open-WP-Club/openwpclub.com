@@ -284,11 +284,11 @@
         "name": "WP-eu-vat.zip",
         "url": "https://github.com/Open-WP-Club/eu-vat-wp/releases/download/1.0.0/WP-eu-vat.zip",
         "size": 11461,
-        "downloadCount": 11,
+        "downloadCount": 12,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 11
+    "releaseDownloads": 12
   },
   {
     "id": "fulfill-for-woocommerce",
@@ -674,11 +674,11 @@
         "name": "logo-link-wp.zip",
         "url": "https://github.com/Open-WP-Club/logo-link-wp/releases/download/1.3.0/logo-link-wp.zip",
         "size": 18916,
-        "downloadCount": 22,
+        "downloadCount": 24,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 22
+    "releaseDownloads": 24
   },
   {
     "id": "multi-store-sync-for-woocommerce",
@@ -968,11 +968,11 @@
         "name": "plugin-hub.zip",
         "url": "https://github.com/Open-WP-Club/plugin-hub/releases/download/1.8.0/plugin-hub.zip",
         "size": 124965,
-        "downloadCount": 9,
+        "downloadCount": 10,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 9
+    "releaseDownloads": 10
   },
   {
     "id": "plugins-showcase-wp",
@@ -1098,7 +1098,7 @@
     "id": "purgekit",
     "name": "PurgeKit",
     "description": "One control centre for every cache layer on a WordPress site. PurgeKit notices when your site changes, purges your cache plugin, host cache, Varnish and CDN in the right order (inside to outside), then warms the cache again.",
-    "version": "0.5.0",
+    "version": "0.7.2",
     "downloads": "",
     "rating": "",
     "githubUrl": "https://github.com/Open-WP-Club/PurgeKit",
@@ -1127,18 +1127,18 @@
       "woocommerce": "",
       "woocommerceTested": ""
     },
-    "releasePublishedAt": "2026-11-30T16:00:17Z",
-    "releaseUrl": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.5.0",
+    "releasePublishedAt": "2026-12-15T16:44:18Z",
+    "releaseUrl": "https://github.com/Open-WP-Club/PurgeKit/releases/tag/0.7.2",
     "releaseAssets": [
       {
-        "name": "purgekit-0.5.0.zip",
-        "url": "https://github.com/Open-WP-Club/PurgeKit/releases/download/0.5.0/purgekit-0.5.0.zip",
-        "size": 232530,
-        "downloadCount": 7,
+        "name": "purgekit-0.7.2.zip",
+        "url": "https://github.com/Open-WP-Club/PurgeKit/releases/download/0.7.2/purgekit-0.7.2.zip",
+        "size": 245556,
+        "downloadCount": 3,
         "contentType": "application/zip"
       }
     ],
-    "releaseDownloads": 7
+    "releaseDownloads": 3
   },
   {
     "id": "rank-math-automation-wp",
