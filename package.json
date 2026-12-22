@@ -33,16 +33,16 @@
   },
   "homepage": "https://openwpclub.com",
   "dependencies": {
-    "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.6",
-    "@iconify-json/lucide": "^1.2.162",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "@iconify-json/lucide": "^1.2.168",
     "@resvg/resvg-js": "^2.6.2",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.5.2",
     "astro-icon": "^1.2.0",
-    "marked": "^18.4.0",
-    "sanitize-html": "^2.18.2",
+    "marked": "^18.4.2",
+    "sanitize-html": "^2.19.0",
     "satori": "^0.63.2",
     "sharp": "^0.35.6",
     "tailwindcss": "^4.3.5"
@@ -52,11 +52,11 @@
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@playwright/test": "^1.65.1",
+    "@playwright/test": "^1.66.1",
     "@types/sanitize-html": "^2.16.2",
     "astro-broken-links": "^0.1.2",
     "pagefind": "^1.6.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }

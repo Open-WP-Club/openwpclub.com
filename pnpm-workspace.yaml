@@ -20,6 +20,7 @@ minimumReleaseAgeExclude:
   - astro-broken-links@0.1.0 || 0.1.1
 
 overrides:
+  css-what: '^8.1.0'
   "@iconify/tools": "^5.0.14"
   esbuild: "^0.28.2"
   nanoid: "^3.3.19"
