@@ -4,8 +4,9 @@ import Logo from './Logo.astro';
 import GitHubIcon from './icons/GitHubIcon.astro';
 import DiscordIcon from './icons/DiscordIcon.astro';
 import TwitterIcon from './icons/TwitterIcon.astro';
+import LinkedInIcon from './icons/LinkedInIcon.astro';
 import HeartIcon from './icons/HeartIcon.astro';
-import { GITHUB_ORG_URL, DISCORD_URL, SPONSOR_URL, TWITTER_URL } from '../lib/config';
+import { GITHUB_ORG_URL, DISCORD_URL, LINKEDIN_URL, SPONSOR_URL, TWITTER_URL } from '../lib/config';
 import DataFreshness from './DataFreshness.astro';
 import pluginsData from '../data/plugins.json';
 
@@ -79,6 +80,12 @@ const buildDate = lastUpdated
             <a href={DISCORD_URL} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
               <DiscordIcon class="size-4" />
               Discord
+            </a>
+          </li>
+          <li>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-gray-400 hover:text-white transition-colors">
+              <LinkedInIcon class="size-4" />
+              LinkedIn
             </a>
           </li>
           {TWITTER_URL && <li>

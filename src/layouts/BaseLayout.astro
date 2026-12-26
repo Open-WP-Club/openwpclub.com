@@ -4,7 +4,7 @@ import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
 import BackToTop from '../components/BackToTop.astro';
 import '../styles/global.css';
-import { GITHUB_ORG_URL, DISCORD_URL, TWITTER_HANDLE, TWITTER_URL } from '../lib/config';
+import { GITHUB_ORG_URL, DISCORD_URL, LINKEDIN_URL, TWITTER_HANDLE, TWITTER_URL } from '../lib/config';
 
 interface Props {
   title: string;
@@ -32,7 +32,7 @@ const orgSchema = {
   name: 'Open WP Club',
   url: 'https://openwpclub.com',
   logo: 'https://openwpclub.com/favicon.svg',
-  sameAs: [GITHUB_ORG_URL, DISCORD_URL],
+  sameAs: [GITHUB_ORG_URL, DISCORD_URL, LINKEDIN_URL],
 };
 ---
 
