@@ -29,3 +29,6 @@ overrides:
   http-cache-semantics: "^4.3.0"
   postcss-selector-parser: "^7.1.6"
   "fflate@<0.7.5": "0.7.5"
+  # svgo 4 still requires css-select 6, which pins the vulnerable domutils 3
+  # (GHSA-pvqx-4ghw-x6gp and related); css-select 7 uses the fixed domutils 4.
+  "svgo>css-select": "^7.0.0"

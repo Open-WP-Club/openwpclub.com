@@ -16,7 +16,8 @@
     "check:links": "tsx scripts/check-links.ts",
     "fetch-data": "tsx scripts/fetch-data.ts",
     "fetch-releases": "node scripts/fetch-releases.mjs",
-    "generate:og": "node scripts/generate-og.mjs"
+    "generate:og": "node scripts/generate-og.mjs",
+    "generate:icons": "node scripts/generate-icons.mjs"
   },
   "keywords": [
     "wordpress",
