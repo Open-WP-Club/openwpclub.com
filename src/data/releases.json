@@ -1,5 +1,23 @@
 [
   {
+    "repo": "multi-store-sync-for-woocommerce",
+    "name": "6.3.1",
+    "version": "6.3.1",
+    "publishedAt": "2026-12-27T08:36:47Z",
+    "url": "https://github.com/Open-WP-Club/multi-store-sync-for-woocommerce/releases/tag/6.3.1",
+    "notes": "## WooCommerce Multi-Store Sync 6.3.1\n\n- Release 6.3.1: sync products that refer to a deleted image\n\n### Installation\nDownload `multi-store-sync-for-woocommerce.zip` and upload it via **Plugins → Add New → Upload Plugin**.\n",
+    "category": "plugin"
+  },
+  {
+    "repo": "google-scholar-wp",
+    "name": "1.8.0",
+    "version": "1.8.0",
+    "publishedAt": "2026-12-27T07:48:15Z",
+    "url": "https://github.com/Open-WP-Club/google-scholar-wp/releases/tag/1.8.0",
+    "notes": "## What's Changed\n* Release 1.8.0 by @MrGKanev in https://github.com/Open-WP-Club/google-scholar-wp/pull/15\n\n\n**Full Changelog**: https://github.com/Open-WP-Club/google-scholar-wp/compare/1.7.0...1.8.0",
+    "category": "plugin"
+  },
+  {
     "repo": "plugin-hub",
     "name": "1.9.0",
     "version": "1.9.0",
@@ -15,15 +33,6 @@
     "publishedAt": "2026-12-26T13:29:32Z",
     "url": "https://github.com/Open-WP-Club/Priority-Processing-WooCommerce/releases/tag/1.10.0",
     "notes": "\n- New: fee rules: percentage fee with minimum/maximum, free above a subtotal (with a \"free over\" hint), free for chosen roles, free-priority coupons, and products/categories excluded from priority.\n- New: dispatch schedule: working days and holidays, a cutoff notice that names the next working day, and an optional estimated dispatch date at checkout and on the thank-you page.\n- New: handling time goal: overdue priority orders are flagged in a new *Priority* column, with an *Overdue priority* filter and an admin warning. Statistics add fee revenue this month, the 30-day priority rate and average completion times.\n- New: customers can add priority after purchase from My Account and pay the fee as a separate small order.\n- New: open priority orders can be listed first on the orders list.\n- New: tax status and tax class settings for the priority fee.\n- New: WooCommerce Subscriptions: priority is no longer copied to subscriptions, renewal and resubscribe orders, so renewals do not become free priority orders.\n- New: WooCommerce Analytics > Orders gets a Priority filter (also for the charts) and a Priority column, included in the CSV download. Advanced Order Export For WooCommerce gets a Priority field.\n- New: removing priority from a paid order can refund the fee (through the gateway when supported).\n- Translations: the template was regenerated (it still listed strings of the settings page removed in 1.9) and all new strings are translated to Bulgarian.\n- Fix: the Checkout Block never showed the priority option (its inner block was never rendered). It now renders in the order summary.\n- Fix: orders placed through the Checkout Block paid the fee but were not flagged as priority (no admin badge, statistics or daily-limit count).\n- Fix: toggling priority in the Checkout Block no longer reloads the whole cart. It uses the Store API, so the address the customer typed is kept.\n- Fix: the orders list showed the ⚡ twice (also on the Preview link).\n- Fix: statistics \"today / this week / this month\" and the refresh time use the store timezone instead of UTC.\n- Fix: PHP 8.6 deprecation (class constant named `NAMESPACE` in the REST controller).\n- Fix: uninstall also removes the daily limit, cart button and daily counter data.\n- Perf: the Checkout Block script no longer depends on `wp-components`. The default settings are written once per version, not on every admin request. Store API responses no longer re-register the checkout hooks.\n- Dev: PHPUnit 13.5, @wordpress/env 12, pnpm 12.30, newer GitHub Actions, and patched transitive dev dependencies. Added the Playwright e2e suite (`pnpm run test:e2e`).\n\n\n\n---\n\n### 📦 Plugin Download\n- **WordPress Plugin**: [`Priority-Processing-WooCommerce.zip`](https://github.com/Open-WP-Club/Priority-Processing-WooCommerce/releases/download/1.10.0/Priority-Processing-WooCommerce.zip)\n- **Installation**: Download and upload via WordPress Admin → Plugins → Add New → Upload Plugin\n\n*Built automatically from tag 1.10.0*",
-    "category": "plugin"
-  },
-  {
-    "repo": "multi-store-sync-for-woocommerce",
-    "name": "6.2.0",
-    "version": "6.2.0",
-    "publishedAt": "2026-12-25T20:42:50Z",
-    "url": "https://github.com/Open-WP-Club/multi-store-sync-for-woocommerce/releases/tag/6.2.0",
-    "notes": "## WooCommerce Multi-Store Sync 6.2.0\n\n- Release 6.2.0: send every product field, match linked products by SKU, fix deletions and WP-CLI\n\n### Installation\nDownload `wc-multi-store-sync-6.2.0.zip` and upload via **Plugins → Add New → Upload Plugin**.\n",
     "category": "plugin"
   },
   {
@@ -60,15 +69,6 @@
     "publishedAt": "2026-09-29T17:55:47Z",
     "url": "https://github.com/Open-WP-Club/payment-method-highlighter-for-wooCommerce/releases/tag/1.4.0",
     "notes": "**Full Changelog**: https://github.com/Open-WP-Club/payment-method-highlighter-for-wooCommerce/compare/1.2.1...1.4.0",
-    "category": "plugin"
-  },
-  {
-    "repo": "google-scholar-wp",
-    "name": "1.7.0",
-    "version": "1.7.0",
-    "publishedAt": "2026-09-24T12:46:16Z",
-    "url": "https://github.com/Open-WP-Club/google-scholar-wp/releases/tag/1.7.0",
-    "notes": "## What's Changed\r\n* Allow additional google scholar profiles. Shortcode: [scholar_profile profile_id=\"OTHER_PROFILE_ID\"] by @Pragalbhv in https://github.com/Open-WP-Club/google-scholar-wp/pull/13\r\n* Allow additional Google Scholar profiles by @MrGKanev in https://github.com/Open-WP-Club/google-scholar-wp/pull/14\r\n\r\n## New Contributors\r\n* @Pragalbhv made their first contribution in https://github.com/Open-WP-Club/google-scholar-wp/pull/13\r\n\r\n**Full Changelog**: https://github.com/Open-WP-Club/google-scholar-wp/compare/1.6.0...1.7.0\n\n---\n\n### 📦 Plugin Download\n- **WordPress Plugin**: [`google-scholar-wp.zip`](https://github.com/Open-WP-Club/google-scholar-wp/releases/download/1.7.0/google-scholar-wp.zip)\n- **Installation**: Download and upload through WordPress Admin → Plugins → Add New → Upload Plugin\n\n*Built automatically from tag 1.7.0*",
     "category": "plugin"
   },
   {
